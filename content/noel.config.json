@@ -160,19 +160,28 @@
       "day": 17,
       "title": "Partie 17",
       "src": "",
-      "platforms": {}
+      "platforms": {
+        "spotify": "https://open.spotify.com/episode/4eJnr16EefvDMbNLIeNGjq?si=fi5mNv4TRoqEKtJ5oAR5sQ",
+        "youtube": ""
+      }
     },
     {
       "day": 18,
       "title": "Partie 18",
       "src": "",
-      "platforms": {}
+      "platforms": {
+        "spotify": "https://open.spotify.com/episode/7loLvnu2flN3AEzT4vYry0?si=J7ygRwSGQeqH5hnqVLCi_Q",
+        "youtube": ""
+      }
     },
     {
       "day": 19,
       "title": "Partie 19",
       "src": "",
-      "platforms": {}
+      "platforms": {
+        "spotify": "https://open.spotify.com/episode/1bdlclx0RjFer4xyAHI5sT?si=lGK-GUU4QYyjPq6bBpAXwg",
+        "youtube": ""
+      }
     },
     {
       "day": 20,
